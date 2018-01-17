@@ -1,12 +1,19 @@
 # Typography
 
 Headings
+
 Main Heading
+
 Subheading
+
 Section header
+
 Sub section header
+
 Bold content
+
 Body content
+
 Button labels
 
 Paragraphs
@@ -19,13 +26,17 @@ Default text
 ## Buttons
 
 Standard
+
 Primary Action
+
 Secondary Action
+
 Alert Action
 
 ## Button Groups
 
 < button
+
 > button
 
 ## Combo button
