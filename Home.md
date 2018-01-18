@@ -1,7 +1,10 @@
 # Typography
 Following the Canada.ca Theme Font should be Helvetica; Ariel; Sans-Serif
+
 https://en.wikipedia.org/wiki/Helvetica
+
 https://en.wikipedia.org/wiki/Arial
+
 https://en.wikipedia.org/wiki/Sans-serif
 
 ## Headings
