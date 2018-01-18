@@ -1,43 +1,43 @@
 # Typography
 
-Headings
+## Headings
 
-Main Heading
+## Main Heading
 
-Subheading
+## Subheading
 
-Section header
+## Section header
 
-Sub section header
+## Sub section header
 
-Bold content
+## Bold content
 
-Body content
+## Body content
 
-Button labels
+## Button labels
 
-Paragraphs
+## Paragraphs
 
-Default text
+## Default text
 
 
 # 2.0 Form Elements
 
 ## Buttons
 
-Standard
+### Standard
 
-Primary Action
+### Primary Action
 
-Secondary Action
+### Secondary Action
 
-Alert Action
+### Alert Action
 
 ## Button Groups
 
-< button
+### < button
 
-> button
+a### 
 
 ## Combo button
 
