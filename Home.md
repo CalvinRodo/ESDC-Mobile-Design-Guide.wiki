@@ -27,13 +27,13 @@
 See: http://wet-boew.github.io/wet-boew-styleguide/v4/design/buttons-en.html
 
 ### Standard
-
+![Standard action button](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/standard.png)
 ### Primary Action
-
+![Primary action button](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/primary.png)
 ### Secondary Action
 
 ### Alert Action
-![Alert Button](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/Alert.png)
+![Alert action button](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/Alert.png)
 ## Button Groups
 
 ### < button
