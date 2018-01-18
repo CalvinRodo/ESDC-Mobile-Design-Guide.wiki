@@ -35,7 +35,7 @@ See: http://wet-boew.github.io/wet-boew-styleguide/v4/design/buttons-en.html
 ### Alert Action
 ![Alert action button](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/Alert.png)
 ## Button Groups
-
+![Button group](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/ButtonGroup.png)
 ### < button
 
 ### > button
@@ -45,7 +45,7 @@ See: http://wet-boew.github.io/wet-boew-styleguide/v4/design/buttons-en.html
 (Dropdown)
 
 ## Text input
-
+![Text input](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/ButtonGroup.png)
 (Example)
 
 ## Text input with button attached
