@@ -21,7 +21,7 @@
 ## Default text
 
 
-# 2.0 Form Elements
+# Form Elements
 
 ## Buttons
 See: http://wet-boew.github.io/wet-boew-styleguide/v4/design/buttons-en.html
