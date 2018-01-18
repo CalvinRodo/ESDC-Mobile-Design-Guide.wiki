@@ -33,7 +33,7 @@ See: http://wet-boew.github.io/wet-boew-styleguide/v4/design/buttons-en.html
 ### Secondary Action
 
 ### Alert Action
-
+![Alert Button](https://raw.githubusercontent.com/CalvinRodo/ESDC-Mobile-Design-Guide/master/Alert.png)
 ## Button Groups
 
 ### < button
